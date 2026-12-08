@@ -1,4 +1,26 @@
-# Architecture
+# Архитектура / Architecture
+
+[Русский](#русский) · [English](#english)
+
+## Русский
+
+Основа — API CEF и рендеринг/runtime Chromium. TOMNY CEF — слой дистрибутивов и патчей, а не самостоятельный движок рендеринга.
+
+```text
+Закреплённые Chromium + CEF + depot_tools
+  -> проверенные патчи для ревизии
+  -> GN и инструменты Windows
+  -> инкрементальная сборка Release x64
+  -> штатная упаковка CEF
+  -> smoke-тесты и интеграция Genesis
+  -> манифест, уведомления, хеши, релиз
+```
+
+Builder отделён от runtime. История upstream и промежуточные результаты остаются локально; здесь — собственные изменения и их происхождение. Будущие оптимизации памяти, планирования процессов, сети и безопасности должны быть независимыми, обратимыми, проверенными на влияние на безопасность и сравнёнными с совместимой немодифицированной сборкой upstream. Не отключать sandbox и проверки безопасности ради сборки.
+
+---
+
+## English
 
 Upstream CEF API and Chromium rendering/runtime remain the base. TOMNY CEF is the distribution and patch layer, not an independent rendering engine.
 

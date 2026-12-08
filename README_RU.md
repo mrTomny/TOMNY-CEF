@@ -1,6 +1,6 @@
 # TOMNY CEF
 
-Собственные сборки CEF и воспроизводимые изменения Chromium от TOMNY LABS. [English](README.md).
+Собственные сборки CEF и воспроизводимые изменения Chromium от TOMNY LABS. [English](README.md#english).
 
 ## Состояние
 На 08.12.2026 первая локальная компиляция Windows x64 Release продолжается. Базовые версии: Chromium 158.0.8127.108, CEF 8127. Готовый проверенный дистрибутив ещё не выпущен. Оптимизации памяти, производительности и приватности — направления будущих экспериментов, а не реализованные свойства.
@@ -11,3 +11,7 @@
 [Сборка](BUILD.md) · [Архитектура](ARCHITECTURE.md) · [Дорожная карта](ROADMAP.md) · [Контроль релиза](RELEASE_CHECKLIST.md).
 
 Сборщик: [TOMNY CEF Builder](https://github.com/mrTomny/TOMNY-CEF-Builder). Проект независим от upstream; лицензии и права распространения подлежат проверке.
+
+[Полный двуязычный каталог документации](README.md#документация--documentation).
+
+**Языки / Languages:** RU и EN равноправны; обновлять оба раздела одновременно. / Russian and English have equal standing; update both sections together.
