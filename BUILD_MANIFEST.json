@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "draft_unverified",
+  "as_of": "2026-12-08",
+  "project": "TOMNY CEF",
+  "platform": "windows",
+  "architecture": "x64",
+  "configuration": "Release",
+  "upstream": {
+    "cef_branch": "8127",
+    "cef_commit": "89004482e7003e635a6178275ac8c294c1512103",
+    "chromium_version": "158.0.8127.108",
+    "chromium_commit": "5ff9b21a37fbc784561076fb23670ae4694bb605",
+    "depot_tools_commit": "132599ebbd8d22d1b1bd5ea703a6d3bc493edd71"
+  },
+  "toolchain": {
+    "visual_studio_reported": "2026 18.9.12105.275",
+    "windows_sdk_reported": "10.0.28000.0",
+    "effective_versions_verified": false
+  },
+  "build": {
+    "pgo_reported": false,
+    "gn_args": null,
+    "targets_reported": [
+      "cefclient",
+      "cefsimple"
+    ],
+    "patches_reported": [
+      "Windows locale workaround",
+      "MIDL elevated tracing baseline update",
+      "MIDL updater legacy baseline update"
+    ],
+    "patch_hashes": null
+  },
+  "verification": {
+    "source_imported": false,
+    "build_completed": false,
+    "distribution_validated": false,
+    "license_review_complete": false
+  },
+  "artifacts": [],
+  "notes": "Reported local baseline; verify against actual checkout, effective flags and tools before release. No binaries approved."
+}
