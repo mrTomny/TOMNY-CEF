@@ -7,7 +7,11 @@
 Собственные сборки CEF и воспроизводимые изменения Chromium от TOMNY LABS. [English](#english).
 
 ### Состояние
-На 08.12.2026 первая локальная компиляция Windows x64 Release продолжается. Базовые версии: Chromium 158.0.8127.108, CEF 8127. Готовый проверенный дистрибутив ещё не выпущен. Оптимизации памяти, производительности и приватности — направления будущих экспериментов, а не реализованные свойства.
+На 24.12.2026 текущая контрольная точка — **TOMNY CEF 0.2.0 Package 15** (Windows x64 Release, Chromium 158.0.8127.108 / CEF 8127). Комплект SDK_minimal и Runtime_client собран локально. Манифест проверен 1250/1250 файлов; два холодных запуска примеров прошли. Интеграция в тестовый Genesis подтверждена, в том числе пять успешных обновлений YouTube через VPN и совместная работа VPN + DNS.
+
+В 0.2.0 развиваются независимые профили, сетевой адаптер профиля, маршруты VPN/DNS профилей и вкладок, независимые загрузки и аудио. Package 15 устраняет конкретную регрессию `ERR_ABORTED (-3)` при обновлении страницы; проверка локального потока, запросов Service Worker и возврата маршрута прошла. Полная сетевая, медиа- и релизная приёмка не завершена; оптимизации скорости и ресурсов не объявляются без измерений.
+
+Репозиторий остаётся приватным; исходные патчи и комплект двигателя ещё не экспортированы в него полностью. Публичного выпуска нет, лицензионная проверка обязательна. [Состояние проверки](TESTING.md) · [Манифест](BUILD_MANIFEST.json).
 
 ### Назначение
 Получить воспроизводимый движок для Genesis и сторонних приложений. Хранить конфигурации, точечные патчи, сведения о происхождении и результаты испытаний; не копировать весь Chromium в Git.
@@ -24,7 +28,11 @@ Custom Chromium Embedded Framework distributions and reproducible engine patches
 
 [Русская версия](README_RU.md) · [Build](BUILD.md) · [Roadmap](ROADMAP.md)
 
-**Status: pre-release / first local build in progress (2026-12-08).** No validated binary release is available yet. The initial goal is a Windows x64 Release baseline, not a claim of improved performance or a new rendering engine.
+**Development checkpoint: TOMNY CEF 0.2.0 Package 15 (2026-12-24).** Windows x64 Release, Chromium 158.0.8127.108 / CEF 8127. SDK_minimal and Runtime_client were built locally, 1250/1250 manifest entries verified, two cold-start runtime checks passed, and integration in the Genesis test build confirmed. The author verified five successful YouTube reloads over VPN and simultaneous VPN/DNS.
+
+Development focuses on independent profile network adapters, VPN/DNS profile and tab routing, independent downloads and audio. Package 15 addresses the reproducible ERR_ABORTED (-3) reload regression; local streaming, Service Worker requests and route restoration checks passed. Complete network, media and release acceptance is pending. No performance or blanket security claims.
+
+This repository remains private; reviewed source patches and the distribution have not been fully exported here. There is no public binary release; licensing review is required. See [testing](TESTING.md) and [manifest](BUILD_MANIFEST.json).
 
 The companion [TOMNY CEF Builder](https://github.com/mrTomny/TOMNY-CEF-Builder) manages the build lifecycle. This repository will contain engine-specific configuration, reviewable patches, provenance, test evidence and release metadata. Upstream Chromium and CEF are not vendored here.
 

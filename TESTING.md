@@ -5,7 +5,7 @@
 ## Русский
 
 ### Доказательства
-Сообщалось о ходе первой локальной сборки; результаты тестов и исполняемые файлы ещё не импортированы. Приёмка Windows и публичный релиз ожидаются.
+24.12.2026 — Package 15: локальная сборка и упаковка, 1250/1250 файлов манифеста; runtime smoke 2/2 холодных запуска, SDK Minimal собран. Локальные регрессии: простой поток navigation preload, поток TransformStream и baseline XHR — по 18 проверок. TransformStream первый запуск 16/18 из-за отдельной ошибки сокета 10055 до переключения, повтор 18/18. Проверены отсутствие пересечения двух маршрутов, F5 и возврат Direct. Автор подтвердил загрузку YouTube, 5/5 F5 и VPN + DNS. Воспроизведение медиа в отдельном smoke не проверялось, полный аудит изоляции и всех комбинаций не окончен. Сырые журналы и бинарники не импортированы. См. BUILD_MANIFEST.json.
 
 ### Обязательные проверки
 - Компиляция: закреплённая ревизия, фактические GN args, проверка выходных файлов и повторная инкрементальная сборка.
@@ -20,7 +20,7 @@
 ## English
 
 ### Evidence status
-Local first-build progress has been reported; no test results or executable artifacts have been imported here. Windows acceptance and public release remain pending.
+December 24 — Package 15: local build/package, manifest 1250/1250 entries, runtime smoke 2/2 cold launches, minimal SDK packaged. Local regressions: plain navigation-preload stream, TransformStream and XHR baseline, 18 checks each. TransformStream initially 16/18 due to a separate socket error 10055 before route cutover; rerun 18/18. No route crossing, F5 and direct restoration verified in those scenarios. The author confirmed YouTube loading, 5/5 F5 and VPN + DNS. Media playback was not tested by the separate smoke run; broader isolation and combination acceptance remain pending. Raw logs and binaries are not imported. See BUILD_MANIFEST.json.
 
 ### Required tests
 - Compile checks: exact pinned revision, effective GN flags, output verification; repeat incremental build.

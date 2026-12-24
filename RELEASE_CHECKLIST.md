@@ -4,7 +4,7 @@
 
 ## Русский
 
-Все пункты открыты до появления доказательств. Приватный Preview не является публичным релизом.
+Приватный Preview не является публичным релизом. На 24.12.2026 локально подтверждены компиляция, упаковка и проверка манифеста Package 15, два холодных запуска и конкретная регрессия Genesis. Эти результаты не заменяют полную релизную приёмку, экспорт соответствующих исходников и проверку лицензий.
 
 - [ ] Версия/тег, коммит и рабочее дерево проверены.
 - [ ] Записано происхождение upstream, инструментов и конфигурация.
@@ -25,7 +25,7 @@
 
 ## English
 
-All unchecked until evidence is attached. Private preview is not a public release.
+Private preview is not a public release. December 24 local evidence confirms Package 15 compilation, packaging, manifest verification, two cold starts and the specific Genesis regression. These results do not establish full release acceptance, corresponding-source export or licensing clearance.
 
 - [ ] Exact version/tag and source commit recorded; working tree reviewed.
 - [ ] Upstream/toolchain provenance and build configuration recorded.

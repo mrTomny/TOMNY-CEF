@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "draft_unverified",
-  "as_of": "2026-12-08",
+  "status": "local_development_checkpoint_not_public_release",
+  "as_of": "2026-12-24",
   "project": "TOMNY CEF",
   "platform": "windows",
   "architecture": "x64",
@@ -34,10 +34,34 @@
   },
   "verification": {
     "source_imported": false,
-    "build_completed": false,
+    "build_completed": true,
     "distribution_validated": false,
     "license_review_complete": false
   },
   "artifacts": [],
-  "notes": "Reported local baseline; verify against actual checkout, effective flags and tools before release. No binaries approved."
+  "notes": "Original reported toolchain baseline retained; effective versions and full source export remain unverified. A local development package is confirmed below, not a public or fully licensed binary release. GN arguments are not copied here; only the package hash is recorded.",
+  "local_checkpoint": {
+    "name": "TOMNY CEF 0.2.0 Package 15",
+    "base": "TOMNY CEF 0.2.0 Package 14",
+    "as_of": "2026-12-24",
+    "cef_version": "158.0.0-HEAD.3749+g8900448+chromium-158.0.8127.108",
+    "chromium_version": "158.0.8127.108",
+    "cef_commit": "89004482e7003e635a6178275ac8c294c1512103",
+    "chromium_commit": "5ff9b21a37fbc784561076fb23670ae4694bb605",
+    "selected_component": "engine",
+    "changed_artifact": "libcef.dll",
+    "sdk": "release_only_minimal",
+    "runtime": "Runtime_client",
+    "manifest_files_checked": 1250,
+    "manifest_files_valid": 1250,
+    "manifest_sha256": "2a8c0c8f2fed8d2803e796a1fdc0b30a972329de7bab216011134638d5c43a75",
+    "args_sha256": "13d830f114ddf63df25e2ec7efee2f5b261045c0adcae53f3f35548f71e4920c",
+    "libcef_sha256": "a1e0cb6b39e5339a9c035465ee6be4ce41e3041a4ce8ca1286b097194a56f8c8",
+    "libcef_bytes": 477367296,
+    "runtime_smoke": "PASS (two cold launches)",
+    "playback": "NOT_TESTED in package smoke",
+    "genesis_regression": "PASS: 3 local scenarios x 18 checks; one rerun after socket error. Author confirmed 5/5 F5 and VPN+DNS.",
+    "license_review": "REQUIRED",
+    "public_release": false
+  }
 }

@@ -4,7 +4,7 @@
 
 ## Русский
 
-Репозиторий пока содержит документацию; полного проверенного рецепта нет до импорта конфигураций и патчей.
+В локальной среде с TOMNY CEF Builder собран Package 15 (24.12.2026). Последний цикл: инкрементальная компиляция только libcef.dll, затем упаковка полного SDK_minimal/Runtime_client на основании принятого Package 14. В этом приватном репозитории пока нет полного импортированного проверенного рецепта и соответствующих патчей.
 
 1. Выбрать CEF/Chromium из BUILD_MANIFEST.json, проверить совместимость и ревизию depot_tools.
 2. Установить совместимые Windows SDK и Visual Studio, записать версии. Использовать [штатную автоматизацию CEF](https://github.com/chromiumembedded/cef/wiki/AutomatedBuildSetup) в изолированном пространстве.
@@ -19,7 +19,7 @@
 
 ## English
 
-This repository is documentation-only until reviewed build configuration and patches are imported. Do not treat this as a complete recipe yet.
+Package 15 was built locally using TOMNY CEF Builder on December 24: incremental libcef.dll compilation followed by full SDK_minimal/Runtime_client packaging using Package 14 as the base. This private repository remains documentation-only until reviewed build configuration and patches are imported. Do not treat this as a complete recipe yet.
 
 1. Select the pinned CEF and Chromium revisions in BUILD_MANIFEST.json. Confirm actual upstream compatibility and depot_tools pin.
 2. Install revision-compatible Windows SDK and Visual Studio tooling; record precise versions. Use the upstream CEF automation workflow in an isolated workspace. See [CEF automated builds](https://github.com/chromiumembedded/cef/wiki/AutomatedBuildSetup).
