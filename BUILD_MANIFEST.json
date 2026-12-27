@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "local_development_checkpoint_not_public_release",
-  "as_of": "2026-12-24",
+  "status": "local_release_candidate_not_public_release",
+  "as_of": "2026-12-27",
   "project": "TOMNY CEF",
   "platform": "windows",
   "architecture": "x64",
@@ -16,7 +16,10 @@
   "toolchain": {
     "visual_studio_reported": "2026 18.9.12105.275",
     "windows_sdk_reported": "10.0.28000.0",
-    "effective_versions_verified": false
+    "effective_versions_verified": false,
+    "windows_sdk_effective_link": "10.0.28000.0",
+    "msvc_effective_link": "14.29.30133 (VS2019 BuildTools)",
+    "linker_graph_verified": true
   },
   "build": {
     "pgo_reported": false,
@@ -35,12 +38,48 @@
   "verification": {
     "source_imported": false,
     "build_completed": true,
+    "local_manifest_validated": true,
     "distribution_validated": false,
     "license_review_complete": false
   },
   "artifacts": [],
-  "notes": "Original reported toolchain baseline retained; effective versions and full source export remain unverified. A local development package is confirmed below, not a public or fully licensed binary release. GN arguments are not copied here; only the package hash is recorded.",
+  "notes": "Version 0.2.0 is the planned release tag; Package 32 is an internal build checkpoint. Hashes refer to local artifacts, not available download links. Full source export, clean Windows acceptance and redistribution review remain pending. Effective toolchain paths from the linker graph are not a full reproducibility proof. No secrets or raw GN args are included.",
   "local_checkpoint": {
+    "name": "TOMNY CEF 0.2.0 Package 32",
+    "release_version": "0.2.0",
+    "base": "TOMNY CEF 0.2.0 Package 31",
+    "as_of": "2026-12-27",
+    "cef_version": "158.0.0-HEAD.3749+g8900448+chromium-158.0.8127.108",
+    "chromium_version": "158.0.8127.108",
+    "cef_commit": "89004482e7003e635a6178275ac8c294c1512103",
+    "chromium_commit": "5ff9b21a37fbc784561076fb23670ae4694bb605",
+    "selected_component": "engine",
+    "changed_artifacts": [
+      "libcef.dll",
+      "ffmpeg.dll"
+    ],
+    "sdk": "release_only_minimal",
+    "runtime": "Runtime_client",
+    "manifest_files_checked": 1254,
+    "manifest_files_valid": 1254,
+    "manifest_sha256": "1b22299cc71bdd5463ec29dd36e9b169b9173ade089d78e6935cf4cec087792a",
+    "builder_package_sha256": "52d2393d2545c8527361fb061b061a4fd4f7e9cec378b74678355fef998bf8cb",
+    "args_sha256": "3ce83240980ca0ab9b1db297b712000012ccfa712b0c8a08a630db0eaaed7347",
+    "libcef_sha256": "6bc99b19cdde0c5fdb4ce40cdf739b1f0cfa650da92278bcea226b5add38e8b0",
+    "libcef_bytes": 474789888,
+    "ffmpeg_sha256": "1b4bb747d04e1969d36350412a2409ea0146f02c070d1907241cbbf7a3e72749",
+    "ffmpeg_bytes": 3709440,
+    "ffmpeg_component": true,
+    "runtime_smoke": "PASS (2 cold starts)",
+    "packaging_playback": "NOT_TESTED",
+    "genesis_playback": "PASS (author confirmed MP4 H.264/AAC and WebM VP8/Vorbis)",
+    "modified_ffmpeg_loader": "PASS (1 source file modified/recompiled, 351 existing link inputs, changed DLL loaded via unchanged libcef)",
+    "modified_ffmpeg_playback": "NOT_TESTED",
+    "license_review": "REQUIRED",
+    "public_release": false
+  },
+  "release_version": "0.2.0",
+  "previous_checkpoint": {
     "name": "TOMNY CEF 0.2.0 Package 15",
     "base": "TOMNY CEF 0.2.0 Package 14",
     "as_of": "2026-12-24",
