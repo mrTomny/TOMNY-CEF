@@ -16,6 +16,8 @@
   -> манифест, уведомления, хеши, релиз
 ```
 
+В 0.2.0 модуль FFmpeg отделён от libcef.dll как динамическая библиотека; её заменяемость проверена на изменённом исходнике с сохранением ABI. Полные исходные материалы и повторяемый рецепт ещё подлежат экспорту.
+
 Builder отделён от runtime. История upstream и промежуточные результаты остаются локально; здесь — собственные изменения и их происхождение. Будущие оптимизации памяти, планирования процессов, сети и безопасности должны быть независимыми, обратимыми, проверенными на влияние на безопасность и сравнёнными с совместимой немодифицированной сборкой upstream. Не отключать sandbox и проверки безопасности ради сборки.
 
 ---
@@ -33,6 +35,8 @@ Pinned Chromium + CEF + depot_tools
   -> smoke tests + Genesis integration
   -> manifest, notices, checksums, release
 ```
+
+In 0.2.0, FFmpeg is a DLL separate from libcef.dll; replacement with modified source and compatible ABI has been verified at load time. Full corresponding source and reproducible recipe remain to be exported.
 
 Builder is a separate project. Its UI and scheduler do not belong in the runtime distribution. Keep upstream history and intermediate output in local workspaces, and store only authored changes and provenance here.
 
