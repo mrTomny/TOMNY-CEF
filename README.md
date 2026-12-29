@@ -7,11 +7,11 @@
 Собственные сборки CEF и воспроизводимые изменения Chromium от TOMNY LABS. [English](#english).
 
 ### Состояние
-На 27.12.2026 готовится выпуск **TOMNY CEF 0.2.0** для Windows x64 Release (Chromium 158.0.8127.108 / CEF 158.0.0-HEAD.3749). Внутренняя контрольная точка Package 32: SDK_minimal и Runtime_client успешно собраны и упакованы; 1254/1254 записей манифеста независимо сверены, два холодных запуска успешны. Код выпуска ещё не опубликован.
+На 29.12.2026 подготовлен и проверен двоичный комплект **TOMNY CEF 0.2.0** для Windows x64 Release (Chromium 158.0.8127.108 / CEF 158.0.0-HEAD.3749).
 
-Движок реализует независимые настройки сети и звука профилей, маршруты VPN/DNS отдельных вкладок и независимые загрузки. На Package 15 исправлена регрессия F5 через VPN (`ERR_ABORTED (-3)`); автор подтвердил пять успешных обновлений YouTube из пяти и VPN + DNS. В актуальном Genesis используется штатный менеджер паролей Chromium с интерфейсом Genesis; подтверждены пользовательские сценарии. FFmpeg вынесен в DLL: автор проверил MP4 и WebM. Изменённый исходник FFmpeg успешно перекомпилирован и перелинкован отдельно; неизменённый libcef.dll штатно загрузил модифицированную DLL в изолированном тесте. Отдельное воспроизведение с альтернативной DLL и полная проверка лицензий ещё не завершены.
+SDK_minimal и Runtime_client содержат согласованные ABI и ресурсы. Сетевые маршруты, звук, загрузки и интеграция с Genesis развиваются на уровне движка. FFmpeg поставляется отдельной DLL без декодеров H.264/AAC; для проверенных форматов используются системные декодеры Windows Media Foundation. Реальные тесты Genesis: 10/10 локальных медиасценариев, включая 4K, AAC, перемотку и повтор. cefclient и cefsimple загрузили HTTPS в Windows Sandbox (Windows 11 24H2) без флага отключения песочницы.
 
-Репозиторий приватный; полные патчи и комплект не экспортированы. Публичный выпуск, распространение бинарников и лицензионное решение остаются отдельными этапами. [Результаты](TESTING.md) · [Манифест](BUILD_MANIFEST.json).
+Подробности комплекта, SHA-256, ограничения и статус лицензий: [TOMNY CEF 0.2.0](RELEASE_0.2.0.md). Независимый проект, не официальный выпуск upstream CEF.
 
 ### Назначение
 Получить воспроизводимый движок для Genesis и сторонних приложений. Хранить конфигурации, точечные патчи, сведения о происхождении и результаты испытаний; не копировать весь Chromium в Git.
@@ -28,11 +28,11 @@ Custom Chromium Embedded Framework distributions and reproducible engine patches
 
 [Русская версия](README_RU.md) · [Build](BUILD.md) · [Roadmap](ROADMAP.md)
 
-**TOMNY CEF 0.2.0 release candidate (2026-12-27).** Windows x64 Release, Chromium 158.0.8127.108 / CEF 158.0.0-HEAD.3749. Internal checkpoint Package 32: SDK_minimal and Runtime_client compiled and packaged; 1254/1254 manifest entries independently verified, two cold starts passed. No public binary release yet.
+**TOMNY CEF 0.2.0** distribution prepared and tested on December 29, 2026 for Windows x64 Release, Chromium 158.0.8127.108 / CEF 158.0.0-HEAD.3749.
 
-Engine-level features include independent profile network and audio settings, per-tab VPN/DNS routing, and independent downloads. Package 15 corrected the VPN reload ERR_ABORTED (-3) regression; the author confirmed five successful YouTube reloads and simultaneous VPN/DNS. Current Genesis uses Chromium's native password manager with Genesis styling; author-confirmed real-site scenarios worked. FFmpeg is a separate DLL; original MP4 and WebM playback was verified by the author. A modified FFmpeg source file was compiled and relinked separately; unchanged libcef.dll loaded the modified DLL normally in an isolated test. Playback using the alternative DLL and full licensing acceptance remain pending.
+SDK_minimal and Runtime_client carry matching ABI and resources. Engine-level work includes network/audio routing, independent downloads and Genesis integration. FFmpeg is a separate DLL without H.264/AAC decoders; tested formats use Windows Media Foundation system decoders. Genesis passed 10/10 local media scenarios, including 4K, AAC, seek and replay. cefclient and cefsimple loaded HTTPS in Windows Sandbox (Windows 11 24H2) without a sandbox-disabling flag.
 
-This repository remains private; reviewed source patches and the distribution have not been fully exported. Public binary distribution and licensing approval are separate steps. See [testing](TESTING.md) and [manifest](BUILD_MANIFEST.json).
+See [release information](RELEASE_0.2.0.md) for the package, SHA-256, limitations and licensing status. Independent project, not an official upstream CEF distribution.
 
 The companion [TOMNY CEF Builder](https://github.com/mrTomny/TOMNY-CEF-Builder) manages the build lifecycle. This repository will contain engine-specific configuration, reviewable patches, provenance, test evidence and release metadata. Upstream Chromium and CEF are not vendored here.
 
