@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "distribution_candidate_validated_not_published",
+  "status": "release_artifact_verified",
   "as_of": "2026-12-29",
   "project": "TOMNY CEF",
   "platform": "windows",
@@ -51,7 +51,8 @@
       "sha256": "90ef87990489f1a1550631fd722b111cdc900adc527a9ecd2983783abc457df1",
       "verified_payload_files": 1269,
       "total_entries": 1271,
-      "publication": "not_uploaded"
+      "publication": "uploaded_verified",
+      "download_url": "https://github.com/mrTomny/TOMNY-CEF/releases/download/v0.2.0/TOMNY-CEF-0.2.0-windows-x64.zip"
     },
     {
       "name": "FFmpeg corresponding source (included in release archive)",
@@ -79,7 +80,8 @@
     "genesis_media_fixture": "PASS (10/10; varying frame drops on OBS-1080p)",
     "windows_sandbox": "PASS (cefclient and cefsimple HTTPS; no --no-sandbox argument)",
     "license_review": "REQUIRED",
-    "public_release": false
+    "public_release": null,
+    "release_url": "https://github.com/mrTomny/TOMNY-CEF/releases/tag/v0.2.0"
   },
   "release_version": "0.2.0",
   "previous_checkpoint": {
